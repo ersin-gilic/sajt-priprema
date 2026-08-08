@@ -46,6 +46,9 @@
     <!-- VELIKI PRIKAZ E-KNJIGE NAKON TAČNE ŠIFRE -->
     <div id="ebook-content">
         <h2>E-Book Zbirka za Prijemni Ispit – FON Beograd (247 str.)</h2>
+        <p style="font-size: 0.9rem; color: #555;">
+            🔄 <em>Zbirka se svake godine osvežava novim održanim rokovima. Primećene greške možete prijaviti na Viber/WhatsApp radi ažuriranja.</em>
+        </p>
         <iframe src="zbirka-fon-komplet.pdf#toolbar=0" class="pdf-frame"></iframe>
     </div>
 
@@ -54,7 +57,6 @@
             event.preventDefault();
             var inputPass = document.getElementById('pass').value;
             
-            // ŠIFRA ZA FON ZBIRKU (promenite "fon2026" po želji kad god hoćete):
             if (inputPass === 'fon2026') {
                 document.getElementById('lock-screen').style.display = 'none';
                 document.getElementById('ebook-content').style.display = 'block';
