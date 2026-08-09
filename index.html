@@ -16,7 +16,7 @@
         
         header { background-color: #003366; color: white; text-align: center; padding: 2.5rem 1rem; width: 100%; }
         header h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem; }
-        header p { font-size: 1.1rem; opacity: 0.95; max-width: 800px; margin: 0 auto; }
+        header p { font-size: 1.1rem; opacity: 0.95; max-width: 800px; margin: 0 auto; text-align: center; }
         
         .layout-container { display: flex; flex-direction: row; gap: 1.5rem; width: 1250px; margin: 2rem auto; padding: 0 1rem; }
         .sidebar { width: 420px; flex-shrink: 0; }
@@ -27,9 +27,11 @@
         h2 { color: #003366; border-bottom: 2px solid #003366; padding-bottom: 0.5rem; margin-top: 0; margin-bottom: 1rem; font-size: 1.35rem; font-weight: bold; }
         h3 { color: #003366; font-size: 1.05rem; margin-top: 1.2rem; margin-bottom: 0.6rem; font-weight: bold; }
 
+        p { text-align: justify; }
+
         .preview-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 1rem; }
         .preview-item { background: #fafafa; border: 1px solid #ddd; padding: 1rem; border-radius: 6px; text-align: center; width: 100%; }
-        .preview-item h3 { margin-top: 0; margin-bottom: 0.8rem; color: #003366; font-size: 1.1rem; }
+        .preview-item h3 { margin-top: 0; margin-bottom: 0.8rem; color: #003366; font-size: 1.1rem; text-align: center; }
         
         .pdf-viewer-container { width: 100%; height: 380px; border: 1px solid #ccc; border-radius: 4px; overflow: hidden; margin-bottom: 1rem; background: #fff; }
         iframe { width: 100%; height: 100%; border: none; display: block; }
@@ -43,15 +45,15 @@
         .contact-btn:hover { background-color: #218838; }
 
         .services-list { list-style-type: none; padding: 0; margin: 0; }
-        .services-list li { padding: 0.6rem 0; border-bottom: 1px solid #eee; font-size: 0.93rem; line-height: 1.5; }
+        .services-list li { padding: 0.6rem 0; border-bottom: 1px solid #eee; font-size: 0.93rem; line-height: 1.5; text-align: justify; }
         .services-list li:last-child { border-bottom: none; }
         .services-list strong { color: #003366; }
         
         .bio-box { background: #f8f9fa; border-left: 4px solid #003366; padding: 12px 15px; border-radius: 4px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 1rem; }
-        .notice-box { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; border-radius: 4px; font-size: 0.88rem; color: #856404; margin-top: 1.2rem; line-height: 1.5; }
+        .notice-box { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; border-radius: 4px; font-size: 0.88rem; color: #856404; margin-top: 1rem; line-height: 1.5; text-align: justify; }
 
         .blur-overlay { background: #e9ecef; border: 2px dashed #003366; padding: 1.2rem; border-radius: 6px; text-align: center; margin-top: 1.5rem; }
-        .blur-overlay p { font-weight: bold; font-size: 0.98rem; margin: 0; color: #003366; }
+        .blur-overlay p { font-weight: bold; font-size: 0.98rem; margin: 0; color: #003366; text-align: center; }
         
         .payment-info { background: #f8f9fa; border-left: 4px solid #003366; padding: 12px 15px; border-radius: 4px; margin-top: 1rem; }
         .payment-info ul { list-style: none; padding: 0; margin: 0; }
@@ -88,6 +90,10 @@
                     Zaposlen na Državnom univerzitetu u Novom Pazaru (DUNP) od 2019. godine.
                 </div>
                 <p style="font-size: 0.92rem; margin: 0;">Godinama unazad uspešno pripremam maturante za polaganje prijemnih ispita iz matematike na tehničkim i prirodno-matematičkim fakultetima, kao i studente za polaganje fakultetskih matematičkih predmeta.</p>
+                
+                <div class="notice-box">
+                    <strong>Napomena:</strong> U skladu sa zakonom i etičkim kodeksom, privatne časove <u>ne držim</u> studentima Državnog univerziteta u Novom Pazaru (DUNP).
+                </div>
             </div>
 
             <!-- PRIVATNI ČASOVI I CENOVNIK -->
@@ -150,10 +156,6 @@
                     <li><strong>💻 Interaktivna tabla & PDF prezentacije:</strong> Časovi se izvode uz savremene grafičke table. Nakon svakog održanog časa, polaznici po želji dobijaju kompletne, detaljno urađene PDF beleške/prezentacije sa časa za lakše ponavljanje.</li>
                     <li><strong>💬 Mentorska podrška 24/7:</strong> Polaznici imaju potpunu slobodu da u bilo koje doba dana ili noći pošalju privatnu poruku na Viber/WhatsApp sa zadatkom ili nedoumicom na koju naiđu tokom samostalnog vežbanja.</li>
                 </ul>
-
-                <div class="notice-box">
-                    <strong>Napomena:</strong> U skladu sa zakonom i etičkim kodeksom, privatne časove <u>ne držim</u> studentima Državnog univerziteta u Novom Pazaru (DUNP).
-                </div>
 
                 <a href="https://wa.me/381665216741" class="contact-btn" target="_blank">📱 Zakažite čas na WhatsApp / Viber</a>
             </div>
