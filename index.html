@@ -52,6 +52,14 @@
         .payment-info ul { list-style: none; padding: 0; margin: 0; }
         .payment-info li { padding: 0.4rem 0; border-bottom: 1px solid #eee; font-size: 0.92rem; word-break: break-all; }
         .payment-info li:last-child { border-bottom: none; }
+
+        /* Tabela cena */
+        .price-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+        .price-table th, .price-table td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+        .price-table th { background-color: #003366; color: white; }
+        .price-table tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        .faculty-price-box { background: #eef5fc; border-left: 4px solid #003366; padding: 12px; margin-top: 15px; border-radius: 4px; font-size: 0.93rem; }
     </style>
 </head>
 <body>
@@ -76,22 +84,67 @@
                 <p style="font-size: 0.92rem; margin-bottom: 0;">Godinama unazad uspešno pripremam maturante za polaganje prijemnih ispita iz matematike na tehničkim i prirodno-matematičkim fakultetima, kao i studente za polaganje fakultetskih matematičkih predmeta.</p>
             </div>
 
-            <!-- PRIVATNI ČASOVI -->
+            <!-- PRIVATNI ČASOVI I CENOVNIK -->
             <div class="card">
                 <h2>Privatni Časovi & Priprema</h2>
-                <p style="font-size: 0.92rem;">Časovi iz svih matematičkih predmeta namenjeni su maturantima i studentima svih fakulteta:</p>
+                <p style="font-size: 0.92rem;">Časovi se održavaju online (uz rad na grafičkoj tabli) ili uživo, namenjeni maturantima i studentima svih fakulteta:</p>
                 
+                <!-- PRIJEMNI ISPIT -->
+                <h3 style="color: #003366; font-size: 1.05rem; margin-top: 1.2rem; margin-bottom: 0.5rem;">📐 Priprema za Prijemni Ispit (Cenovnik po kandidatu):</h3>
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Broj kandidata</th>
+                            <th>Cena časa (60 min)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1 kandidat</strong> (Individualni čas)</td>
+                            <td><strong>1.500 RSD</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>2 kandidata</strong></td>
+                            <td><strong>1.200 RSD</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>3 – 5 kandidata</strong></td>
+                            <td><strong>1.000 RSD</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>5 – 10 kandidata</strong></td>
+                            <td><strong>800 RSD</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>10 – 20 kandidata</strong></td>
+                            <td><strong>700 RSD</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Preko 20 kandidata</strong></td>
+                            <td><strong>500 RSD</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- FAKULTETI -->
+                <div class="faculty-price-box">
+                    <strong style="color: #003366; font-size: 1rem;">📘 Fakultetski Predmeti (Sve Matematike):</strong><br>
+                    Priprema kolokvijuma i ispita (Matematika 1, 2, 3, Analiza, Algebra, Integrali...):<br>
+                    💰 <strong>Cena individualnog časa (60 min): 2.000 RSD</strong>
+                </div>
+
+                <!-- METODOLOGIJA I PODRŠKA -->
+                <h3 style="color: #003366; font-size: 1.05rem; margin-top: 1.2rem; margin-bottom: 0.5rem;">✨ Kako izgleda nastava & Dodatne pogodnosti:</h3>
                 <ul class="services-list">
-                    <li><strong>🎓 Priprema maturanata za prijemni:</strong> Višegodišnje iskustvo u radu za ETF, FON, MATF, TMF, FTN i ostale srodne fakultete.</li>
-                    <li><strong>📘 Fakultetski predmeti:</strong> Priprema kolokvijuma i ispita iz svih matematičkih predmeta na tehničkim i matematičkim fakultetima (Matematika 1, 2, 3, Analiza, Algebra, Integrali...).</li>
-                    <li><strong>💻 Online i Rad uživo:</strong> Interaktivna nastava uz rad na grafičkoj tabli.</li>
+                    <li><strong>💻 Interaktivna tabla & PDF prezentacije:</strong> Časovi se izvode uz savremene grafičke table. Nakon svakog odžanog časa, polaznici po želji dobijaju kompletne, detaljno urađene PDF beleške/prezentacije sa časa za lakše ponavljanje.</li>
+                    <li><strong>💬 Mentorska podrška 24/7:</strong> Polaznici imaju potpunu slobodu da u bilo koje doba dneva ili noći pošalju privatnu poruku na Viber/WhatsApp sa zadatkom ili nedoumicom na koju naiđu tokom samostalnog vežbanja.</li>
                 </ul>
 
                 <div class="notice-box">
                     <strong>Napomena:</strong> U skladu sa zakonom i etičkim kodeksom, privatne časove <u>ne držim</u> studentima Državnog univerziteta u Novom Pazaru (DUNP).
                 </div>
 
-                <a href="https://wa.me/381665216741" class="contact-btn" target="_blank">📱 Kontaktirajte me na WhatsApp / Viber</a>
+                <a href="https://wa.me/381665216741" class="contact-btn" target="_blank">📱 Zakažite čas na WhatsApp / Viber</a>
             </div>
 
             <!-- KONTATK I UPLATA -->
@@ -174,7 +227,7 @@
                     <div class="preview-item">
                         <h3>Probni Test – FON Beograd</h3>
                         <div class="pdf-viewer-container">
-                            <iframe src="https://docs.google.com/viewer?url=https://ersin-gilic.github.io/sajt-priprema/probno-fon.pdf.pdf&embedded=true"></iframe>
+                            <iframe src="https://docs.google.com/viewer?url=https://ersin-gilic.github.io/sajt-priprema/probno-fon-demo.pdf&embedded=true"></iframe>
                         </div>
                         <a href="probno-fon.pdf.pdf" download class="download-btn">📥 Preuzmi probni test (FON)</a>
                     </div>
